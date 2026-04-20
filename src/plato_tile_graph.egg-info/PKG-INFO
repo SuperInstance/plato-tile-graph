@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: plato-tile-graph
+Version: 0.1.0
+Summary: Tile dependency DAG — impact analysis, cycle detection, topological sort
+License: MIT
+Requires-Python: >=3.8
